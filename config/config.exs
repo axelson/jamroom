@@ -16,7 +16,6 @@ config :jamroom, JamroomWeb.Endpoint,
   secret_key_base: "RwSstVPCy1KxJRqo05QuOP8T9CgTomCQmtNPrghMeXLAz178WohZbXhrj7skm0zI",
   render_errors: [view: JamroomWeb.ErrorView, accepts: ~w(html json)],
   pubsub_server: Jamroom.InternalPubSub,
-
   live_view: [
     signing_salt: "pls.pls.poogy123"
   ]
@@ -44,8 +43,7 @@ config :esbuild,
 config :dart_sass,
   version: "1.61.0",
   default: [
-    args:
-      ~w(--load-path=node_modules --no-source-map css/app.scss ../priv/static/assets/app.css),
+    args: ~w(--load-path=node_modules --no-source-map css/app.scss ../priv/static/assets/app.css),
     cd: Path.expand("../assets", __DIR__)
   ]
 
