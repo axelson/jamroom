@@ -42,7 +42,7 @@ defmodule Jamroom.MixProject do
       {:gettext, "~> 0.11"},
       {:jason, "~> 1.0"},
       {:plug_cowboy, "~> 2.1"},
-      {:phoenix_live_view, "~> 0.20.17"},
+      {:phoenix_live_view, "~> 1.0.20"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 0.5 or ~> 1.0"},
       {:esbuild, "~> 0.8", runtime: Mix.env() == :dev},

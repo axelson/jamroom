@@ -7,14 +7,14 @@ defmodule Jamroom.BandTest do
 
   test "add_at/2" do
     assert Jamroom.Band.add_at(0, "fort") |> hd == "fort"
-    clean_up
+    clean_up()
   end
 
   test "add_at/2 cannot have same object in two places" do
     assert Jamroom.Band.add_at(0, "fort") |> hd == "fort"
     {:error, _} = Jamroom.Band.add_at(1, "fort")
 
-    clean_up
+    clean_up()
   end
 
   test "remove_at/1" do
@@ -32,7 +32,7 @@ defmodule Jamroom.BandTest do
     Jamroom.Band.add_at(0, "Freddy")
     assert Jamroom.Band.guitarist() == "Freddy"
 
-    clean_up
+    clean_up()
   end
 
   test "adding to already taken spot shouldn't add anything" do
