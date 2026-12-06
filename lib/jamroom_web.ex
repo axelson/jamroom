@@ -19,10 +19,12 @@ defmodule JamroomWeb do
 
   def controller do
     quote do
-      use Phoenix.Controller, namespace: JamroomWeb
+      use Phoenix.Controller, formats: [html: "View", json: "View"]
       use Gettext, backend: JamroomWeb.Gettext
 
       import Plug.Conn
+
+      plug :put_layout, html: {JamroomWeb.LayoutView, :app}
       alias JamroomWeb.Router.Helpers, as: Routes
     end
   end

@@ -32,7 +32,7 @@ defmodule Jamroom.MixProject do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:phoenix, "~> 1.7.0"},
+      {:phoenix, "~> 1.7"},
       {:phoenix_view, "~> 2.0"},
       {:phoenix_pubsub, "~> 2.0"},
       {:phoenix_html, "~> 4.0"},
@@ -42,11 +42,11 @@ defmodule Jamroom.MixProject do
       {:gettext, "~> 0.11"},
       {:jason, "~> 1.0"},
       {:plug_cowboy, "~> 2.1"},
-      {:phoenix_live_view, "~> 1.0.20"},
+      {:phoenix_live_view, "~> 1.0.20 or ~> 1.1"},
       {:telemetry_metrics, "~> 1.0"},
       {:telemetry_poller, "~> 0.5 or ~> 1.0"},
       {:esbuild, "~> 0.8", runtime: Mix.env() == :dev},
-      {:dart_sass, "~> 0.7", only: :dev},
+      {:dart_sass, "~> 0.7", only: :dev}
     ]
   end
 
