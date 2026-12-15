@@ -1,5 +1,13 @@
 defmodule Jamroom.BandTest do
-  use ExUnit.Case, async: true
+  # Jamroom.Band is a named singleton, so every test starts from an empty band.
+  use ExUnit.Case, async: false
+
+  setup do
+    reset_band()
+    on_exit(&reset_band/0)
+  end
+
+  defp reset_band, do: Enum.each(0..4, &Jamroom.Band.remove_at/1)
 
   test "members/0" do
     assert Jamroom.Band.members() |> length == 5
